@@ -1,0 +1,7 @@
+Model,Accuracy,Precision_Weighted,Recall_Weighted,F1_Weighted,F1_Macro,Train_Time_Sec
+Random Forest (Tuned),0.9706,0.971,0.9706,0.9707,0.9338,1214.33
+Random Forest,0.9645,0.9646,0.9645,0.9645,0.9265,60.08
+XGBoost,0.9542,0.9567,0.9542,0.9549,0.9241,123.26
+Decision Tree,0.9456,0.9454,0.9456,0.9455,0.8682,21.73
+K-Nearest Neighbors (KNN),0.8906,0.9042,0.8906,0.8942,0.8316,0.51
+Logistic Regression,0.6763,0.7821,0.6763,0.711,0.6588,157.07

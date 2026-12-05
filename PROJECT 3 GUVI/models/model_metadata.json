@@ -1,0 +1,28 @@
+{
+  "winner_model": "Random Forest (Tuned)",
+  "base_model_tuned": "Random Forest",
+  "best_params": {
+    "n_estimators": 300,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 0.6,
+    "max_depth": 30
+  },
+  "requires_scaling": false,
+  "test_accuracy": 0.9706,
+  "test_f1_weighted": 0.9707,
+  "test_f1_macro": 0.9338,
+  "cv_accuracy": 0.9844,
+  "n_selected_features": 46,
+  "n_total_features": 63,
+  "class_names": [
+    "Aspen",
+    "Cottonwood/Willow",
+    "Douglas-fir",
+    "Krummholz",
+    "Lodgepole Pine",
+    "Ponderosa Pine",
+    "Spruce/Fir"
+  ],
+  "random_state": 42
+}

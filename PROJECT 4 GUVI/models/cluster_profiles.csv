@@ -1,0 +1,4 @@
+cluster,count,avg_carat,avg_price_inr,avg_price_per_carat,avg_cut,avg_color,avg_clarity,top_cut,top_clarity,cluster_name,description
+1,24942,0.4040722476144656,92071.2812124128,217175.39508006323,3.1474621121000723,3.7957260845160774,3.7389142811322267,Ideal,VS2,Affordable Small Diamonds,"Small, budget-friendly stones with high cut/clarity grades ideal for everyday jewelry."
+0,21112,0.9406934444865479,388272.9668435013,398203.09454906767,2.6724137931034484,3.3908203865100415,2.5210306934444864,Ideal,SI1,Mid-range Balanced Diamonds,"Balanced in carat weight, proportions, and cost for versatile mid-tier purchases."
+2,7740,1.6766782945736434,940395.9534883721,554941.079078911,2.752067183462532,2.1921188630490955,2.2861757105943155,Premium,SI2,Premium Heavy Diamonds,"Large, high-carat, high-value statement stones commanding premium market pricing."

@@ -1,0 +1,138 @@
+{
+  "name": "Business Reputation & Insights Analyzer Flow",
+  "description": "Langflow workflow chaining Google Maps review input, sentiment & topic extraction, period summarization, and actionable operational recommendations.",
+  "data": {
+    "nodes": [
+      {
+        "id": "ChatInput-Reviews",
+        "type": "genericNode",
+        "position": { "x": 80, "y": 220 },
+        "data": {
+          "type": "ChatInput",
+          "node": {
+            "display_name": "Google Maps Reviews Input",
+            "description": "Structured CSV/JSON reviews (user, rating, date, review_text, business_name).",
+            "template": {
+              "input_value": {
+                "type": "str",
+                "value": ""
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "Prompt-SentimentTopic",
+        "type": "genericNode",
+        "position": { "x": 400, "y": 140 },
+        "data": {
+          "type": "Prompt",
+          "node": {
+            "display_name": "Sentiment & Topic Extraction Prompt",
+            "template": {
+              "template": {
+                "type": "prompt",
+                "value": "Analyze each Google Maps review and return JSON with sentiment (positive/neutral/negative), confidence, and themes (service, staff, pricing, ambience, cleanliness, product_quality, wait_time):\n\n{reviews}"
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "LLM-Classifier",
+        "type": "genericNode",
+        "position": { "x": 740, "y": 140 },
+        "data": {
+          "type": "OpenAIModel",
+          "node": {
+            "display_name": "LLM / HuggingFace Sentiment & Topic Analyzer",
+            "template": {
+              "model_name": { "type": "str", "value": "gpt-4o-mini" },
+              "temperature": { "type": "float", "value": 0.0 }
+            }
+          }
+        }
+      },
+      {
+        "id": "Prompt-Recommendations",
+        "type": "genericNode",
+        "position": { "x": 1080, "y": 220 },
+        "data": {
+          "type": "Prompt",
+          "node": {
+            "display_name": "Executive Summary & Recommendation Prompt",
+            "template": {
+              "template": {
+                "type": "prompt",
+                "value": "Given these structured sentiment & theme analytics and competitor benchmarks:\n{analytics_json}\n\nGenerate:\n1. Weekly/Monthly highlights\n2. Operational improvement suggestions\n3. Trend-based recommendations\n4. Competitor comparison highlights"
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "LLM-Recommender",
+        "type": "genericNode",
+        "position": { "x": 1420, "y": 220 },
+        "data": {
+          "type": "OpenAIModel",
+          "node": {
+            "display_name": "LLM Strategy & Recommendation Generator",
+            "template": {
+              "model_name": { "type": "str", "value": "gpt-4o-mini" },
+              "temperature": { "type": "float", "value": 0.2 }
+            }
+          }
+        }
+      },
+      {
+        "id": "ChatOutput-Insights",
+        "type": "genericNode",
+        "position": { "x": 1760, "y": 220 },
+        "data": {
+          "type": "ChatOutput",
+          "node": {
+            "display_name": "Business Insights Output"
+          }
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e1",
+        "source": "ChatInput-Reviews",
+        "target": "Prompt-SentimentTopic",
+        "sourceHandle": "message",
+        "targetHandle": "reviews"
+      },
+      {
+        "id": "e2",
+        "source": "Prompt-SentimentTopic",
+        "target": "LLM-Classifier",
+        "sourceHandle": "prompt",
+        "targetHandle": "input_value"
+      },
+      {
+        "id": "e3",
+        "source": "LLM-Classifier",
+        "target": "Prompt-Recommendations",
+        "sourceHandle": "text_output",
+        "targetHandle": "analytics_json"
+      },
+      {
+        "id": "e4",
+        "source": "Prompt-Recommendations",
+        "target": "LLM-Recommender",
+        "sourceHandle": "prompt",
+        "targetHandle": "input_value"
+      },
+      {
+        "id": "e5",
+        "source": "LLM-Recommender",
+        "target": "ChatOutput-Insights",
+        "sourceHandle": "text_output",
+        "targetHandle": "input_value"
+      }
+    ]
+  }
+}

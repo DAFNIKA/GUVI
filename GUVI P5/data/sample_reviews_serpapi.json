@@ -1,0 +1,62 @@
+{
+  "search_metadata": {
+    "status": "Success",
+    "engine": "google_maps_reviews"
+  },
+  "place_info": {
+    "title": "Brew & Bean Bistro",
+    "place_id": "ChIJ_BrewBean_001",
+    "rating": 4.1,
+    "reviews": 8
+  },
+  "reviews": [
+    {
+      "user": {"name": "Aarav Mehta"},
+      "rating": 5,
+      "iso_date": "2026-10-05T09:30:00Z",
+      "snippet": "Friendly staff, spotless tables, and consistently rich cappuccino. Love the cozy ambience!"
+    },
+    {
+      "user": {"name": "Devansh Patel"},
+      "rating": 2,
+      "iso_date": "2026-10-14T13:15:00Z",
+      "snippet": "Slow service during lunch rush. Waited 25 minutes for a cold brew and sandwich."
+    },
+    {
+      "user": {"name": "Neha Kulkarni"},
+      "rating": 4,
+      "iso_date": "2026-10-22T17:45:00Z",
+      "snippet": "Delicious croissants and warm lighting, though pricing is slightly on the higher side."
+    },
+    {
+      "user": {"name": "Ishita Banerjee"},
+      "rating": 3,
+      "iso_date": "2026-11-02T11:20:00Z",
+      "snippet": "Coffee tastes decent and staff was polite, nothing extraordinary for the price."
+    },
+    {
+      "user": {"name": "Manish Tiwari"},
+      "rating": 1,
+      "iso_date": "2026-11-18T10:10:00Z",
+      "snippet": "Sticky tables and overflowing trash near the entrance. Wait time on Sunday was terrible."
+    },
+    {
+      "user": {"name": "Divya Menon"},
+      "rating": 5,
+      "iso_date": "2026-11-29T15:05:00Z",
+      "snippet": "Quick weekday service, super helpful barista, and very clean seating area."
+    },
+    {
+      "user": {"name": "Simran Kaur"},
+      "rating": 2,
+      "iso_date": "2026-12-06T10:40:00Z",
+      "snippet": "Peak hour queue was poorly managed. Needs extra staff on weekend mornings."
+    },
+    {
+      "user": {"name": "Rahul Bose"},
+      "rating": 5,
+      "iso_date": "2026-12-12T08:50:00Z",
+      "snippet": "Best flat white in the neighborhood! Relaxing playlist and fast Wi-Fi for remote work."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+user,rating,date,review_text,business_name,place_id
+"Aarav Mehta",5,2026-09-04,"Absolutely love Brew & Bean Bistro! The staff is super friendly and welcoming, and the caramel latte is consistently delicious. Cozy ambience for morning reading.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Priya Nair",5,2026-09-07,"Great coffee and warm atmosphere. Clean seating area, fast Wi-Fi, and the barista remembered my order from last week.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Rohan Kapoor",4,2026-09-10,"Good pastries and rich espresso. Slightly pricey compared to nearby cafes, but the quality and calm vibe make up for it.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Sneha Iyer",5,2026-09-14,"My favorite neighborhood cafe. Spotless tables, attentive staff, and the sourdough avocado toast is fresh and flavorful.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Vikram Joshi",3,2026-09-18,"Coffee tastes decent and the interior looks nice, though it took about 15 minutes to get our order on a Friday morning.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Ananya Verma",5,2026-09-21,"Wonderful service! Even when the place got busy, the team stayed cheerful and kept the counter clean.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Kabir Sharma",4,2026-09-25,"Nice ambience with soft music and comfortable chairs. Prices for cold brew are a bit high, yet portion size is fair.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Meera Krishnan",5,2026-09-28,"Best cappuccino in town. Friendly staff, clean restrooms, and relaxing lighting for remote work.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Devansh Patel",2,2026-10-02,"Wait time was way too long during lunchtime. Only one person was taking orders and making drinks, so the line barely moved.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Neha Kulkarni",4,2026-10-05,"Love the hazelnut mocha and cozy decor. Seating gets tight on weekends, so arrive early.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Siddharth Rao",5,2026-10-09,"Consistently great coffee and super polite staff. Everything from the pastry display to the floors is clean.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Ishita Banerjee",3,2026-10-12,"Food quality is okay, nothing extraordinary for the price. Staff was polite, though my iced tea arrived lukewarm.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Arjun Desai",5,2026-10-16,"Fantastic ambience and freshly baked croissants. Worth every rupee for a relaxed breakfast.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Tanvi Malhotra",2,2026-10-19,"Slow service on Saturday morning. We waited 25 minutes for two sandwiches and tables were not cleared promptly.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Karan Singh",4,2026-10-23,"Great flat white and helpful baristas. Parking outside can be tricky during peak hours.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Pooja Reddy",5,2026-10-27,"Warm, inviting cafe with friendly staff and great acoustic music. Always clean and well-maintained.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Nikhil Choudhary",3,2026-10-30,"Decent coffee, average pricing. Nothing bad, just felt a little noisy near the espresso machine.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Riya Sengupta",1,2026-11-03,"Terrible wait time this weekend! Over 30 minutes for a single cold coffee, and the staff seemed overwhelmed with online orders.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Aditya Bhat",4,2026-11-06,"Tasty blueberry muffin and rich americano. Staff is always smiling, though peak hour queues need better management.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Divya Menon",5,2026-11-10,"Amazing service on a weekday afternoon! Quick turnaround, spotless counter, and lovely latte art.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Harsh Vardhan",2,2026-11-13,"Overpriced pastries and slow service during evening rush. My order was mixed up twice before they fixed it.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Shreya Agarwal",4,2026-11-17,"Cozy interior and friendly staff. A bit expensive for daily visits, but great for weekend catch-ups.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Manish Tiwari",1,2026-11-20,"Very disappointed with cleanliness today. Sticky tables, overflowing trash bin near the exit, and a 20-minute wait.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Kavya Pillai",5,2026-11-24,"The barista went out of his way to customize my almond milk latte. Great ambience and fresh food.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Pranav Gokhale",3,2026-11-27,"Coffee is good as usual, but the weekend crowd makes service noticeably slower and seating hard to find.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Nandini Das",2,2026-12-01,"Slow service and lukewarm food. Two tables next to us were left dirty for twenty minutes during the morning rush.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Varun Saxena",4,2026-12-03,"Friendly staff and nice warm lighting. Slightly pricey menu, yet the espresso quality remains top-notch.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Simran Kaur",1,2026-12-06,"Waited 35 minutes on Sunday morning! Needs more staff during peak hours, and the restroom needed cleaning.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Rahul Bose",5,2026-12-08,"Visited on Tuesday morning and had a seamless experience. Quick service, polite team, and delicious cold brew.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Anjali Menon",2,2026-12-10,"The coffee tastes good, but pricing has gone up while wait times got worse. Took forever just to pay at the counter.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Gaurav Khanna",4,2026-12-12,"Great vibe for working and very courteous staff. Weekend mornings are still quite packed.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Sanya Mirza",5,2026-12-14,"Wonderful hot chocolate and warm hospitality! Clean space and relaxing background playlist.",Brew & Bean Bistro,ChIJ_BrewBean_001
+"Aakash Verma",5,2026-09-08,"Urban Roast Cafe has super fast service even on weekends! Reasonable prices and crisp cold brew.",Urban Roast Cafe,ChIJ_UrbanRoast_002
+"Tanya Gupta",4,2026-09-16,"Modern minimal interior and quick counter service. Seating is a bit hard for long work sessions.",Urban Roast Cafe,ChIJ_UrbanRoast_002
+"Mohit Jain",4,2026-09-24,"Very affordable combos and clean cafe. Staff is efficient, though less chatty than other places.",Urban Roast Cafe,ChIJ_UrbanRoast_002
+"Kritika Roy",5,2026-10-03,"Never have to wait more than five minutes! Great pricing, spotless floor, and solid iced latte.",Urban Roast Cafe,ChIJ_UrbanRoast_002
+"Sameer Ali",3,2026-10-14,"Quick service and fair prices, but the ambience feels a bit sterile and loud near the street.",Urban Roast Cafe,ChIJ_UrbanRoast_002
+"Nisha Hegde",4,2026-10-25,"Good value for money and fast Wi-Fi. Pastries are sometimes sold out by afternoon.",Urban Roast Cafe,ChIJ_UrbanRoast_002
+"Deepak Chawla",5,2026-11-05,"Always clean and super quick order turnaround. Best spot for a fast morning espresso.",Urban Roast Cafe,ChIJ_UrbanRoast_002
+"Pallavi Joshi",3,2026-11-18,"Staff seemed rushed and a little cold, though the coffee came out fast and tasted fine.",Urban Roast Cafe,ChIJ_UrbanRoast_002
+"Yashwanth Kumar",4,2026-11-29,"Consistent quality, great pricing, and short wait times even during lunch rush.",Urban Roast Cafe,ChIJ_UrbanRoast_002
+"Esha Chatterjee",5,2026-12-09,"Clean, bright, and speedy service. Love their budget breakfast menu.",Urban Roast Cafe,ChIJ_UrbanRoast_002
+"Ritesh Malhotra",3,2026-09-12,"The Daily Grind has cozy vintage decor, though the tables could be wiped down more frequently.",The Daily Grind,ChIJ_DailyGrind_003
+"Sonal Bhardwaj",2,2026-09-22,"Coffee was burnt and overpriced. Staff ignored us at the register for several minutes.",The Daily Grind,ChIJ_DailyGrind_003
+"Vivek Nambiar",4,2026-10-04,"Nice quiet corner for reading and decent mocha. Service is somewhat slow.",The Daily Grind,ChIJ_DailyGrind_003
+"Chitra Subramanian",2,2026-10-18,"Dusty shelves, sticky menu cards, and a long wait for basic toast.",The Daily Grind,ChIJ_DailyGrind_003
+"Harishankar Rao",3,2026-11-01,"Average coffee and okay ambience. Pricing feels fair, nothing memorable.",The Daily Grind,ChIJ_DailyGrind_003
+"Lavanya Shetty",1,2026-11-15,"Rude staff and dirty restroom. Waited 25 minutes only to get the wrong drink.",The Daily Grind,ChIJ_DailyGrind_003
+"Omkar Kulkarni",4,2026-11-26,"Friendly evening barista and tasty brownies. Morning crowd moves very slowly though.",The Daily Grind,ChIJ_DailyGrind_003
+"Zoya Khan",3,2026-12-05,"Decent latte art and cozy vibe, but cleanliness and service speed need work.",The Daily Grind,ChIJ_DailyGrind_003
